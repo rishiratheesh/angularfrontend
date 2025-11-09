@@ -1,0 +1,102 @@
+.container{
+    padding-left: 15px;
+    margin-top: 10px;
+}
+#searchBox{
+    width: 60%;
+    height: 29px;
+    margin-right: 10px;
+    padding-left: 5px;
+}
+#rangeBox{
+position: relative;
+top: 3px;
+width: 200px;
+}
+.products {
+  margin-top: 35px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 50px;
+  row-gap: 50px;
+}
+
+.product-card {
+  text-align: center;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+.in-stock {
+  background-color: green;
+  color: white;
+}
+
+.out-of-stock {
+  background-color: red;
+  color: white;
+}
+
+.product-card button{
+    text-align: center;
+    margin-bottom: 4px;
+}
+.product-card img{
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+select{
+    width: 130px;
+    height: 24px;
+    margin-right: 5px;
+}
+.pagination-controls{
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.pagination-controls select{
+    height: 20px;
+    margin-right: 20px;
+}
+ label{
+    font-size: 20px;
+    font-weight: 400;
+    margin-right: 10px;
+}
+.page-buttons{
+    display: flex;
+    gap: 5px;
+}
+.page-buttons button{
+    border: none;
+    color: blue;
+    background: #fff;
+     font-size: 20px;
+    font-weight: 400;
+}
+.page-buttons button:hover{
+    color: #050505;
+} 
+
+.page-buttons button.active {
+  background: #1d4ed8;
+  color: white;
+  border-color: #1d4ed8;
+}
+
+.page-buttons button:disabled {
+  background: #e0e0e0;
+  cursor: not-allowed;
+}
